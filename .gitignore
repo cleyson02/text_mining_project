@@ -1,0 +1,25 @@
+# Ambientes Python e configuração local
+/.venv/
+/venv/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+/.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dados baixados e gerados localmente
+/dados/originais/
+/dados/preprocessados/
+/dados/nltk_data/
+
+# Saídas locais de novas execuções
+/resultados/execucao/
+
+# Metadados do sistema operacional
+__MACOSX/
+.DS_Store
+Thumbs.db

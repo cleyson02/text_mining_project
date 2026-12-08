@@ -1,2 +1,6 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Mantém os bytes dos arquivos fornecidos pela Universidade de Coimbra.
+OntoPT/OntoPTv0.6.n3 -text
+OntoPT/LEIAME.txt -text

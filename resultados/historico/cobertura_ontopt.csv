@@ -1,0 +1,3 @@
+etapa,tokens_distintos,tokens_encontrados_ontopt,cobertura_pct
+Antes do stemming,2246,1428,63.579697
+Depois do stemming,1496,1459,97.526738

@@ -1,0 +1,7 @@
+modelo,features,pearson,mse
+Modelo completo,"f_token_ratio, f_5gram, f_tfidf, f_wordnet_synonyms, f_wordnet_hypernyms",0.738402,0.448072
+TF-IDF,f_tfidf,0.678490,0.527236
+OntoPT: sinônimos,f_wordnet_synonyms,0.669149,0.536963
+OntoPT: hiperônimos,f_wordnet_hypernyms,0.625735,0.589543
+5-gramas de caracteres,f_5gram,0.555950,0.669307
+Razão de tokens,f_token_ratio,0.306308,0.881725

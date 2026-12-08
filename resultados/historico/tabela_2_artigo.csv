@@ -1,0 +1,7 @@
+modelo,pearson_artigo,mse_artigo,posicao_pearson,posicao_mse
+Razão de tokens,0.354,0.85,5,5
+5-gramas de caracteres,0.568,0.66,4,4
+TF-IDF,0.694,0.51,2,2
+OntoPT: sinônimos,0.688,0.51,3,2
+OntoPT: hiperônimos,0.117,0.96,6,6
+Modelo completo,0.730,0.46,1,1

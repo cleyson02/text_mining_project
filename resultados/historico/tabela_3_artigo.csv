@@ -1,0 +1,11 @@
+metodo,pearson,mse,posicao_pearson,posicao_mse
+Wordnet-based model,0.735,0.52,6,2
+ASAPPj,0.652,0.61,9,7
+ASAPPy,0.740,0.60,5,6
+Deep Learning Brasil,0.785,0.59,3,5
+IPR,0.826,0.52,1,2
+L2F/L2F INESC,0.778,0.52,4,2
+LIACC,0.493,1.08,10,10
+NILC,0.729,0.64,7,8
+PUCPR,0.678,0.85,8,9
+Stilingue,0.817,0.47,2,1
